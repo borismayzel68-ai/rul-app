@@ -1,1 +1,1 @@
-{"name":"РУЛЬ","short_name":"РУЛЬ","start_url":"./","display":"standalone","background_color":"#181613","theme_color":"#181613","icons":[{"src":"icon.svg","sizes":"192x192 512x512","type":"image/svg+xml"}]}
+{"name":"РУЛЬ","short_name":"РУЛЬ","start_url":"./","display":"standalone","background_color":"#181613","theme_color":"#181613","icons":[{"src":"icon.png","sizes":"512x512","type":"image/png"}]}
